@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mac Codex 用量小组件"
+  short_description: "在 Mac 桌面和菜单栏显示 Codex 本周剩余用量"
+  default_prompt: "Use $mac-codex-usage-widget to install or update my Mac Codex usage widget."
