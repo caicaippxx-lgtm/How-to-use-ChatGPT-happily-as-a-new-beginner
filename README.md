@@ -1,4 +1,4 @@
-# How-to-use-ChatGPT-happily-as-a-new-beginner 
+# How-to-find- mac-codex-usage-quickly
 How to fearlessly and  joyfully start using ChatGPT from scratch, while efficiently making your life more convenient and staying consistent in the long term.
 To help new users manage anxiety around token usage while using ChatGPT or Codex—especially when starting new projects or running new commands—we have introduced several features to help track and optimise consumption:
 
