@@ -9,6 +9,7 @@ We have added an icon for the Mac desktop that allows you to easily check your r
 We have synchronised and added a display showing your weekly balance and usage limits.
 
 3. Usage Trends Widget
-At the bottom of the desktop widget, we have included a trend chart for the last five days. This allows you to monitor your usage patterns over the past five days to a week.
-output<img width="672" height="868" alt="image" src="https://github.com/user-attachments/assets/5977362d-e2eb-453a-b575-1adfe7c10d9c" />
-
+At the bottom of the desktop widget, we have included a trend chart for the last five days.
+This allows you to monitor your usage patterns over the past five days to a week.
+<img width="300" height="200" alt="9177c3ca497bd154b109a424947dd1fc" src="https://github.com/user-attachments/assets/d81bcfef-3ada-43a6-97bf-5df6a7c45876" />
+<img width="300" height="200" alt="ccc7fc398aa177fe8f54503b1c7bffa7" src="https://github.com/user-attachments/assets/c59f22ae-6819-4593-8ce2-911b2002814c" />
